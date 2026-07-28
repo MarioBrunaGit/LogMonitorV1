@@ -1,0 +1,26 @@
+# --- Archivos generados/autogenerados por el propio programa ---
+estado.json
+monitor.log
+monitor.log.*
+monitor.lock
+config.json
+
+# --- Configuración real (contiene contraseñas, IPs, correos de admins) ---
+# La plantilla vacía que se sube al repo es config.example.json
+config.json
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Sistema operativo / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

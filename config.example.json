@@ -1,0 +1,22 @@
+{
+  "ruta_log": "",
+  "id_servidor": "",
+  "errores_a_buscar": {
+  },
+  "configuracion_correo":{
+    "activo": false,
+    "correos_administradores":[
+    ],
+    "SMTP_SERVER": "smtp.gmail.com",
+    "SMTP_PORT": 587,
+    "REMITENTE": "",
+    "PASSWORD": ""
+  },
+  "configuracion_zabbix": {
+    "activo": false,
+    "servidor_ip": "",
+    "puerto": 0,
+    "nombre_host_en_zabbix": "Zabbix server",
+    "zabbix_key": ""
+  }
+}
